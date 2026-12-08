@@ -27,15 +27,15 @@
       "XC",
       "XL"
     ],
-    "derniere_reussite": "2026-12-07T13:33:02Z",
-    "derniere_tentative": "2026-12-07T13:33:02Z",
+    "derniere_reussite": "2026-12-08T14:30:03Z",
+    "derniere_tentative": "2026-12-08T14:30:03Z",
     "nb_pays": 229,
     "ok": true
   },
   "gels": {
-    "date_publication_registre": "2026-12-07T11:02:01.1463284+01:00",
-    "derniere_reussite": "2026-12-07T13:33:15Z",
-    "derniere_tentative": "2026-12-07T13:33:15Z",
+    "date_publication_registre": "2026-12-08T11:21:00.225758+01:00",
+    "derniere_reussite": "2026-12-08T14:30:21Z",
+    "derniere_tentative": "2026-12-08T14:30:21Z",
     "nb_entrees_registre": 8419,
     "nb_entrees_sans_pays": 2761,
     "nb_pays": 115,
@@ -48,8 +48,8 @@
       "edition": "World Economic Outlook (October 2026)",
       "mise_a_jour_source": "2026-10-08 14:43:32"
     },
-    "derniere_reussite": "2026-12-07T13:33:01Z",
-    "derniere_tentative": "2026-12-07T13:33:01Z",
+    "derniere_reussite": "2026-12-08T14:30:03Z",
+    "derniere_tentative": "2026-12-08T14:30:03Z",
     "dette_publique": {
       "annee": 2025,
       "edition": "World Economic Outlook (October 2026)",
