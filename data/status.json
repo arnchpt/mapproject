@@ -27,20 +27,21 @@
       "XC",
       "XL"
     ],
-    "derniere_reussite": "2026-12-09T16:50:02Z",
-    "derniere_tentative": "2026-12-09T16:50:02Z",
+    "derniere_reussite": "2026-12-10T18:18:38Z",
+    "derniere_tentative": "2026-12-10T18:18:38Z",
     "nb_pays": 229,
     "ok": true
   },
   "gels": {
     "date_publication_registre": "2026-12-09T09:53:18.0007362+01:00",
     "derniere_reussite": "2026-12-09T16:50:30Z",
-    "derniere_tentative": "2026-12-09T16:50:30Z",
+    "derniere_tentative": "2026-12-10T18:25:09Z",
+    "erreur": "Téléchargement impossible : https://gels-avoirs.dgtresor.gouv.fr/ApiPublic/api/v1/publication/derniere-publication-fichier-json (<urlopen error timed out>)",
     "nb_entrees_registre": 8419,
     "nb_entrees_sans_pays": 2761,
     "nb_pays": 115,
     "noms_pays_non_rattaches": [],
-    "ok": true
+    "ok": false
   },
   "imf": {
     "croissance_pib": {
@@ -48,8 +49,8 @@
       "edition": "World Economic Outlook (October 2026)",
       "mise_a_jour_source": "2026-10-08 14:43:32"
     },
-    "derniere_reussite": "2026-12-09T16:50:01Z",
-    "derniere_tentative": "2026-12-09T16:50:01Z",
+    "derniere_reussite": "2026-12-10T18:18:37Z",
+    "derniere_tentative": "2026-12-10T18:18:37Z",
     "dette_publique": {
       "annee": 2025,
       "edition": "World Economic Outlook (October 2026)",
